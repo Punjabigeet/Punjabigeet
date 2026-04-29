@@ -1,0 +1,203 @@
+Put your HTML text here
+
+
+🌐 1. HTML (index.html)
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Punjabi Geet</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- HERO SECTION -->
+  <header class="hero">
+    <div class="overlay">
+      <h1>PUNJABI</h1>
+      <h2>GEET</h2>
+      <p>Traditional Punjabi Songs & PDFs</p>
+      <button onclick="scrollToSection()">Explore</button>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section class="about">
+    <h2>About Us</h2>
+    <p>
+      A curated collection of More then 100 classic Punjabi songs, showcasing the essence of Punjabi culture and music. From soulful love songs to timeless folk tales, this booklet offers lyrics to some of the most beloved geet in the Punjabi tradition. Ideal for music lovers, singers, and anyone wanting to connect with the heart of Punjab through its rich melodies and rhythms.
+    </p>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products">
+    <h2>Our Geet Collection</h2>
+
+    <div class="card-container">
+      <div class="card">
+        <h3> Suhaag </h3>
+        <p>this PDF brings joy and beautiful melodies to your wedding sangeet traditional bride side songs for Punjabi weddings.</p>
+        <button>View</button>
+      </div>
+
+      <div class="card">
+        <h3>Ghorian </h3>
+        <p>this PDF brings joy and beautiful melodies to your wedding sangeet traditional groom  side songs for Punjabi weddings</p>
+        <button>View</button>
+      </div>
+
+      <div class="card">
+        <h3>Geeta Naal Raunak </h3>
+        <p>A curated collection of More then 100 classic Punjabi songs, showcasing the essence of Punjabi culture and music. From soulful love songs to timeless folk tales, this booklet offers lyrics to some of the most beloved geet in the Punjabi tradition. Ideal for music lovers, singers, and anyone wanting to connect with the heart of Punjab through its rich melodies and rhythms.</p>
+        <button>View</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact">
+    <h2>Contact</h2>
+    <p>Email: Punjabilokgeet77@email.com</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Punjabi Geet</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+🎨 2. CSS (styles.css)
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background-color: #f5d27a;
+  color: #5a2e0c;
+}
+
+/* HERO */
+.hero {
+  background: url('your-flyer.png') no-repeat center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.overlay {
+  text-align: center;
+  background: rgba(255, 223, 140, 0.85);
+  padding: 40px;
+  border-radius: 10px;
+}
+
+.overlay h1 {
+  font-size: 60px;
+  margin: 0;
+}
+
+.overlay h2 {
+  font-size: 40px;
+  margin: 10px 0;
+}
+
+.overlay button {
+  padding: 10px 20px;
+  border: none;
+  background: #8b3a0e;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.overlay button:hover {
+  background: #a84c1a;
+}
+
+/* SECTIONS */
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.about {
+  background: #fff3cd;
+}
+
+.products {
+  background: #f5d27a;
+}
+
+/* CARDS */
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  width: 250px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card button {
+  margin-top: 10px;
+  padding: 8px 15px;
+  background: #8b3a0e;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+/* CONTACT */
+.contact {
+  background: #fff3cd;
+}
+
+/* FOOTER */
+footer {
+  background: #5a2e0c;
+  color: white;
+  padding: 15px;
+}
+⚙️ 3. JavaScript (script.js)
+function scrollToSection() {
+  document.querySelector(".about").scrollIntoView({
+    behavior: "smooth"
+  });
+}
+
+// Simple fade-in animation
+const cards = document.querySelectorAll(".card");
+
+window.addEventListener("scroll", () => {
+  cards.forEach(card => {
+    const position = card.getBoundingClientRect().top;
+    const screenPosition = window.innerHeight / 1.2;
+
+    if (position < screenPosition) {
+      card.style.opacity = 1;
+      card.style.transform = "translateY(0)";
+    }
+  });
+});
+🧠 How to Use This
+Save files:
+index.html
+styles.css
+script.js
+
+Save your flyer image as:
+
+your-flyer.png
+Open index.html in your browser
